@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "skills": {
+    "medical-document-processor": {
+      "version": "1.0.0",
+      "installedAt": 1775967365211
+    },
+    "medical-terms": {
+      "version": "1.0.0",
+      "installedAt": 1775967401623
+    },
+    "medical-qa": {
+      "version": "1.0.2",
+      "installedAt": 1775967416674
+    },
+    "medical-record-generator": {
+      "version": "1.0.0",
+      "installedAt": 1775967432354
+    }
+  }
+}
